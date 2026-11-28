@@ -1,0 +1,11 @@
+{
+  "name": "gergaji-web-artifact",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/package-web.mjs",
+    "verify:web": "node scripts/verify-web-package.mjs",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" }
+}

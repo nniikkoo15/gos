@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "variants": {
+    "web-production": {
+      "platform": "web",
+      "capabilities": [
+        { "id": "tone-hierarchy", "facetRevision": 1 },
+        { "id": "web-readback", "facetRevision": 1 }
+      ],
+      "productionMarkers": [
+        { "path": "web/index.html", "contains": "<main data-capability=\"tone-hierarchy\">" },
+        { "path": "web/app.js", "contains": "fetch('/build.json'" }
+      ]
+    }
+  }
+}
